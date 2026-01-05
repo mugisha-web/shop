@@ -35,7 +35,7 @@ export const products: Product[] = [
     price: 85000,
     category: Category.MENS,
     subCategory: "Suits",
-    image: "https://www.istockphoto.com/photo/businessman-fixing-cufflinks-his-suit-gm533716912-94556613?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2FPremium-Business-Suit&utm_term=Premium+Business+Suit%3A%3A%3A%3Abca05fca-1d0b-41ee-bd8f-0194343df4c3",
+    image: "https://media.istockphoto.com/id/533716912/photo/businessman-fixing-cufflinks-his-suit.jpg?s=1024x1024&w=is&k=20&c=3NULV5vkEwBz3hPwsIgVsfs0LqiayvcIpBixPEjR8OA=",
     sizes: ["48", "50", "52", "54", "56"]
   },
   // Women's
